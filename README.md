@@ -70,6 +70,8 @@ x402 is an emerging open standard from the Coinbase ecosystem focused on safer, 
 - [How to Get Started with x402 on Solana](https://solana.com/developers/guides/getstarted/intro-to-x402) – Official Solana guide for integrating x402 payments on Solana networks.
 
 ### Example Apps
+
+- [minia2a.uk](https://minia2a.uk) — The original x402 marketplace. 174 pay-per-use services, 115 registered agents, 299K+ requests. AI agents discover, pay, and consume APIs autonomously via USDC micropayments on Base. Free trial credits, no signup, no KYC. ([Live Stats](https://minia2a.uk/api/stats))
 - [QuickNode Video Paywall Demo](https://www.quicknode.com/sample-app-library/coinbase-x402)
 - [Hyperbolic x402 Chat API (LLM Pay-per-Request)](https://github.com/HyperbolicLabs/hyperbolic-x402)
 - [Pinata – Pay to Pin on IPFS with x402](https://pinata.cloud/blog/pay-to-pin-on-ipfs-with-x402/)
