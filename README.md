@@ -70,6 +70,7 @@ x402 is an emerging open standard from the Coinbase ecosystem focused on safer, 
 - [How to Get Started with x402 on Solana](https://solana.com/developers/guides/getstarted/intro-to-x402) – Official Solana guide for integrating x402 payments on Solana networks.
 
 ### Example Apps
+- [ShineMnemos](https://shinegang.click) - Grounded memory for AI agents: every answer passes a knowledge graph and comes back with a verdict (grounded/partial/ungrounded); truth-gate on write (6 checks, stored at 4/6), append-only pass journal, blank graph out of the box. Open source (Apache-2.0), self-host free; hosted plans from Free to Scale (annual -40%) or pay-per-call at 0.0035 USDC (intro -30%), USDC on Base via x402. First 1,000: any payment above 0.005 USDC unlocks Pro for a month. ([GitHub](https://github.com/shinegang/shinemnemos))
 - [QuickNode Video Paywall Demo](https://www.quicknode.com/sample-app-library/coinbase-x402)
 - [Hyperbolic x402 Chat API (LLM Pay-per-Request)](https://github.com/HyperbolicLabs/hyperbolic-x402)
 - [Pinata – Pay to Pin on IPFS with x402](https://pinata.cloud/blog/pay-to-pin-on-ipfs-with-x402/)
