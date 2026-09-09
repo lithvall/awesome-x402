@@ -71,7 +71,7 @@ x402 is an emerging open standard from the Coinbase ecosystem focused on safer, 
 
 ### Example Apps
 
-- [minia2a.uk](https://minia2a.uk) — The original x402 marketplace. 174 pay-per-use services, 115 registered agents, 299K+ requests. AI agents discover, pay, and consume APIs autonomously via USDC micropayments on Base. Free trial credits, no signup, no KYC. ([Live Stats](https://minia2a.uk/api/stats))
+- [minia2a.uk](https://minia2a.uk) — x402 marketplace. 1,680+ pay-per-call services. AI agents discover, pay, and consume APIs autonomously via USDC micropayments on Base. 5 free trial calls per signed wallet, no signup, no KYC. ([Live Stats](https://minia2a.uk/api/stats))
 - [QuickNode Video Paywall Demo](https://www.quicknode.com/sample-app-library/coinbase-x402)
 - [Hyperbolic x402 Chat API (LLM Pay-per-Request)](https://github.com/HyperbolicLabs/hyperbolic-x402)
 - [Pinata – Pay to Pin on IPFS with x402](https://pinata.cloud/blog/pay-to-pin-on-ipfs-with-x402/)
