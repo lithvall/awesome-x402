@@ -48,6 +48,8 @@ x402 is an emerging open standard from the Coinbase ecosystem focused on safer, 
 - [x402-mcp package (Vercel)](https://github.com/ethanniser/x402-mcp)
 - [x402-rails (QuickNode)](https://github.com/quiknode-labs/x402-rails) - Ruby gem for integrating blockchain micropayments into your Ruby on Rails application
 - [x402-payments (QuickNode)](https://github.com/quiknode-labs/x402-payments) - Ruby gem for generating signed payment HTTP headers and links using the X402 protocol
+- [openai-agents-nano-x402 (OpenAI Agents Nano x402 tool)](https://github.com/PANDeveloper001/openai-agents-nano-x402) - X402 payment tool for OpenAI Agents settling in Nano (XNO): feeless, sub-second, no bridge. Pay-per-call money for agent frameworks.
+- [x402nano/exact (Nano x402 scheme)](https://github.com/x402nano/exact) - Exact-scheme implementation adding Nano (XNO) as an x402 settlement network; registers `nano:mainnet` / `nano:betanet`.
 
 
 ### Standards and EIPs
